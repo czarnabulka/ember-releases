@@ -1,6 +1,98 @@
 {
-  "version": "0.7.1",
+  "version": "0.8.0",
   "minecraft": "26.3",
   "loader": "0.20.1",
-  "sha256": "ae1e796675d23e1bf57b4bab1d53e82303bf474668d2ef2f456cb4e143954689"
+  "sha256": "6eff3afdea0526e023012c54ab78bf25cbce845cfc54deea4cffae7b1bf858a0",
+  "files": [
+    {
+      "path": "mods/fabric-api-0.170.0+26.3.jar",
+      "hashes": {
+        "sha1": "da692dc95948b14896fa9b1dc1e16b6dcfeff7c9",
+        "sha512": "a6788f663f7ab3744611952a1515d61373beb09d8db2f2646003c0260773da8300f6081eb8b67d485a2a7472b42093b85fb8fade63c4cd0284e24c755c49e854"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/P7dR8mSH/versions/uim1dISX/fabric-api-0.170.0%2B26.3.jar"
+      ],
+      "fileSize": 1838256,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
+      "path": "mods/sodium-fabric-0.9.4+mc26.3.jar",
+      "hashes": {
+        "sha512": "d606baea4b347afd1b210e0d27a465946e0ca0a78af61dd25b620c54637e68bdb5bd2075ad9d58b14f859e7ed837babffd746ee3b51fe4e02c00aa09650d0c3b",
+        "sha1": "861d8a780378d6b4ee7aa0ec4b15a41ae8ef9d72"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar"
+      ],
+      "fileSize": 1918734,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
+      "path": "mods/lithium-fabric-0.26.6+mc26.3.jar",
+      "hashes": {
+        "sha1": "c76412bbfb645652ca53e5d44c9419b431f18cd0",
+        "sha512": "4c607a6088867b424d3b1ada329dc073090c617f85ca4eb8311bf415e57a499d4c0b02d6fbe3a54cadbe57b36cca6e16871371982dc4316bf37075fa95558403"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/gvQqBUqZ/versions/W9og9eYF/lithium-fabric-0.26.6%2Bmc26.3.jar"
+      ],
+      "fileSize": 924614,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
+      "path": "mods/ferritecore-9.0.0-fabric.jar",
+      "hashes": {
+        "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584",
+        "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar"
+      ],
+      "fileSize": 72677,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
+      "path": "mods/ImmediatelyFast-Fabric-1.17.2+26.3.jar",
+      "hashes": {
+        "sha512": "e245c1039c6889a6a3aba8ada497208ba089883dc200641648f27daadcdd8b8597dea99143858ebbc3c3bbc427354803f4f6aa500bc2e98d8d9455d3dc9b4d77",
+        "sha1": "df87bab7c3c3ce47a512832272bff961ed8c3903"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/5ZwdcRci/versions/T5V2fmpY/ImmediatelyFast-Fabric-1.17.2%2B26.3.jar"
+      ],
+      "fileSize": 107560,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
+      "path": "mods/entityculling-fabric-1.12.3-mc26.3.jar",
+      "hashes": {
+        "sha1": "c16a0d4d72857fe7a19dafc9aea51421d0ebe06d",
+        "sha512": "a24630490778a954c48965e5ded3fe9f095389cd5617b839bb95365cd6fdb2b0cf371df693cd9f71d1e9027fefcbd6161f748d959981ebdd4e6b66b3eeeb41e4"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/NNAgCjsB/versions/GhNW7PQ9/entityculling-fabric-1.12.3-mc26.3.jar"
+      ],
+      "fileSize": 1525400,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    }
+  ]
 }
