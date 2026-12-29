@@ -1,6 +1,6 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "minecraft": "26.3",
   "loader": "0.20.1",
-  "sha256": "646ae5df387a31d15c8a0530568f649b8dbf4ca2788312b2eb5b4caed0b6fd2a"
+  "sha256": "ae1e796675d23e1bf57b4bab1d53e82303bf474668d2ef2f456cb4e143954689"
 }
