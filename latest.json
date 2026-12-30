@@ -1,8 +1,8 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "minecraft": "26.3",
   "loader": "0.20.1",
-  "sha256": "7369c222408ff9caa4f24f4f26cb56fdee1cad3d23c3ae53843ce0ae58603a97",
+  "sha256": "da1ad8c7615f7c0734a7fdeea4143abc1775ee0cef1117599dca81e5a1736669",
   "files": [
     {
       "path": "mods/fabric-api-0.170.0+26.3.jar",
@@ -22,8 +22,8 @@
     {
       "path": "mods/sodium-fabric-0.9.4+mc26.3.jar",
       "hashes": {
-        "sha1": "861d8a780378d6b4ee7aa0ec4b15a41ae8ef9d72",
-        "sha512": "d606baea4b347afd1b210e0d27a465946e0ca0a78af61dd25b620c54637e68bdb5bd2075ad9d58b14f859e7ed837babffd746ee3b51fe4e02c00aa09650d0c3b"
+        "sha512": "d606baea4b347afd1b210e0d27a465946e0ca0a78af61dd25b620c54637e68bdb5bd2075ad9d58b14f859e7ed837babffd746ee3b51fe4e02c00aa09650d0c3b",
+        "sha1": "861d8a780378d6b4ee7aa0ec4b15a41ae8ef9d72"
       },
       "downloads": [
         "https://cdn.modrinth.com/data/AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar"
