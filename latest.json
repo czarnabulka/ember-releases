@@ -1,14 +1,14 @@
 {
-  "version": "0.10.0",
+  "version": "0.11.0",
   "minecraft": "26.3",
   "loader": "0.20.1",
-  "sha256": "da1ad8c7615f7c0734a7fdeea4143abc1775ee0cef1117599dca81e5a1736669",
+  "sha256": "e1d1b5b7721b9ed4b0f913612960a2b3a5648873721381df1ca13f81383449f6",
   "files": [
     {
       "path": "mods/fabric-api-0.170.0+26.3.jar",
       "hashes": {
-        "sha1": "da692dc95948b14896fa9b1dc1e16b6dcfeff7c9",
-        "sha512": "a6788f663f7ab3744611952a1515d61373beb09d8db2f2646003c0260773da8300f6081eb8b67d485a2a7472b42093b85fb8fade63c4cd0284e24c755c49e854"
+        "sha512": "a6788f663f7ab3744611952a1515d61373beb09d8db2f2646003c0260773da8300f6081eb8b67d485a2a7472b42093b85fb8fade63c4cd0284e24c755c49e854",
+        "sha1": "da692dc95948b14896fa9b1dc1e16b6dcfeff7c9"
       },
       "downloads": [
         "https://cdn.modrinth.com/data/P7dR8mSH/versions/uim1dISX/fabric-api-0.170.0%2B26.3.jar"
@@ -22,8 +22,8 @@
     {
       "path": "mods/sodium-fabric-0.9.4+mc26.3.jar",
       "hashes": {
-        "sha512": "d606baea4b347afd1b210e0d27a465946e0ca0a78af61dd25b620c54637e68bdb5bd2075ad9d58b14f859e7ed837babffd746ee3b51fe4e02c00aa09650d0c3b",
-        "sha1": "861d8a780378d6b4ee7aa0ec4b15a41ae8ef9d72"
+        "sha1": "861d8a780378d6b4ee7aa0ec4b15a41ae8ef9d72",
+        "sha512": "d606baea4b347afd1b210e0d27a465946e0ca0a78af61dd25b620c54637e68bdb5bd2075ad9d58b14f859e7ed837babffd746ee3b51fe4e02c00aa09650d0c3b"
       },
       "downloads": [
         "https://cdn.modrinth.com/data/AANobbMI/versions/WpLMZKBh/sodium-fabric-0.9.4%2Bmc26.3.jar"
@@ -52,8 +52,8 @@
     {
       "path": "mods/ferritecore-9.0.0-fabric.jar",
       "hashes": {
-        "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc",
-        "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584"
+        "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584",
+        "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc"
       },
       "downloads": [
         "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar"
@@ -67,8 +67,8 @@
     {
       "path": "mods/ImmediatelyFast-Fabric-1.17.2+26.3.jar",
       "hashes": {
-        "sha1": "df87bab7c3c3ce47a512832272bff961ed8c3903",
-        "sha512": "e245c1039c6889a6a3aba8ada497208ba089883dc200641648f27daadcdd8b8597dea99143858ebbc3c3bbc427354803f4f6aa500bc2e98d8d9455d3dc9b4d77"
+        "sha512": "e245c1039c6889a6a3aba8ada497208ba089883dc200641648f27daadcdd8b8597dea99143858ebbc3c3bbc427354803f4f6aa500bc2e98d8d9455d3dc9b4d77",
+        "sha1": "df87bab7c3c3ce47a512832272bff961ed8c3903"
       },
       "downloads": [
         "https://cdn.modrinth.com/data/5ZwdcRci/versions/T5V2fmpY/ImmediatelyFast-Fabric-1.17.2%2B26.3.jar"
