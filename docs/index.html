@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ember Client</title>
+<meta name="claude:search" content="Website of Ember, a lightweight Minecraft client and launcher for PvP on Windows. Shows hit effects, four HUD profiles to flip through, the launcher and a download button, in Polish and English. Dark page with a glowing block-built flame that moves in 3D with the mouse.">
+<meta name="description" content="Ember to lekki klient Minecrafta do PvP z własnym launcherem na Windows.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ember">
+<meta property="og:description" content="Lekki klient Minecrafta do PvP.">
+<meta property="og:url" content="https://czarnabulka.github.io/ember-releases/">
+<meta property="og:image" content="https://czarnabulka.github.io/ember-releases/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0e11">
+<link rel="icon" href="img/ember.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/onest-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="bar">
+  <a class="logo" href="#start"><img src="img/ember.svg" alt="" width="34" height="34">Ember</a>
+  <nav>
+    <a href="#walka" data-en="Fight">Walka</a>
+    <a href="#profile" data-en="Profiles">Profile</a>
+    <a href="#launcher">Launcher</a>
+    <a href="#pytania" data-en="Questions">Pytania</a>
+  </nav>
+  <button id="lang" type="button" lang="en" aria-label="Switch to English">English</button>
+</header>
+
+<main>
+<section class="hero" id="start">
+  <img class="scene" src="img/scene.webp" alt="" fetchpriority="high">
+  <canvas id="fire" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h1>Ember</h1>
+    <p class="lead" data-en="A lightweight Minecraft client for PvP. You see your armor, cooldowns and hits at a glance, and nothing gets in the way.">Lekki klient Minecrafta do PvP. Zbroję, cooldowny i trafienia widzisz od razu, a reszta nie wchodzi w drogę.</p>
+    <a class="get" data-download href="https://github.com/czarnabulka/ember-releases/raw/main/ember-launcher-0.8.0.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 5-5m-5 5-5-5M5 20h14"/></svg><span data-en="Download for Windows">Pobierz na Windows</span></a>
+    <p class="note"><span data-en="Launcher">Launcher</span> <b data-launcher>0.8.0</b>, 9 MB. Ember <b data-ember>0.13.0</b> <span data-en="for">na</span> Minecraft <b data-minecraft>26.3</b>.</p>
+  </div>
+</section>
+
+<section id="walka" class="fight">
+  <div class="wrap head">
+    <h2 data-en="You can tell when a hit lands">Widać, kiedy trafiasz</h2>
+    <p data-en="The hitmarker answers only to hits the server has confirmed. A ring marks who you're fighting, and the combo counts hits in a row.">Hitmarker reaguje tylko na trafienia potwierdzone przez serwer. Pierścień pokazuje, z kim walczysz, a combo liczy trafienia z rzędu.</p>
+  </div>
+  <figure class="wide"><img src="img/fight.webp" width="1920" height="1080" loading="lazy" alt="Walka w Emberze: pierścień wokół przeciwnika, celownik i licznik combo" data-en-alt="A fight in Ember: a ring around the opponent, the crosshair and the combo counter"></figure>
+  <div class="wrap pair">
+    <figure><img src="img/kill.webp" width="1080" height="675" loading="lazy" alt="Pokonany gracz rozpada się w popiół i żar" data-en-alt="A defeated player crumbles into ash and embers">
+      <figcaption><h3 data-en="Kill effect">Efekt zabójstwa</h3><p data-en="A defeated player burns to ash from head to feet. Only on your own kills.">Pokonany gracz spala się w popiół od głowy do stóp. Tylko przy twoich zabójstwach.</p></figcaption></figure>
+    <figure><img src="img/elytra.webp" width="1120" height="700" loading="lazy" alt="Lot na elytrze ze smugami światła za skrzydłami" data-en-alt="Gliding on an elytra with light trails behind the wings">
+      <figcaption><h3 data-en="Trails">Smugi</h3><p data-en="Light follows your elytra's wing tips, and the pearls and arrows you shoot.">Światło ciągnie się za skrzydłami elytry oraz za twoimi perłami i strzałami.</p></figcaption></figure>
+  </div>
+</section>
+
+<section id="profile" class="profiles">
+  <div class="wrap head">
+    <h2 data-en="One key switches the whole screen">Jeden klawisz zmienia cały ekran</h2>
+    <p data-en="Every mode needs different information. <span class='try'>Press <kbd>B</kbd> here too, just like in the game.</span>">Każdy tryb potrzebuje czego innego. <span class="try">Naciśnij <kbd>B</kbd> także tutaj, tak samo jak w grze.</span></p>
+  </div>
+  <div class="wrap">
+    <div class="tabs" role="tablist" aria-label="Profile">
+      <button role="tab" id="t0" aria-controls="screen" aria-selected="true">Main</button>
+      <button role="tab" id="t1" aria-controls="screen" aria-selected="false" tabindex="-1">BoxPvP</button>
+      <button role="tab" id="t2" aria-controls="screen" aria-selected="false" tabindex="-1">Elytra</button>
+      <button role="tab" id="t3" aria-controls="screen" aria-selected="false" tabindex="-1">Duels</button>
+    </div>
+    <div id="screen" role="tabpanel" aria-labelledby="t0">
+      <img class="on" src="img/profile-main.webp" width="1920" height="1080" loading="lazy" alt="Profil Main" data-en-alt="Main profile">
+      <img src="img/profile-boxpvp.webp" width="1920" height="1080" loading="lazy" alt="Profil BoxPvP" data-en-alt="BoxPvP profile">
+      <img src="img/profile-elytra.webp" width="1920" height="1080" loading="lazy" alt="Profil Elytra" data-en-alt="Elytra profile">
+      <img src="img/profile-duels.webp" width="1920" height="1080" loading="lazy" alt="Profil Duels" data-en-alt="Duels profile">
+    </div>
+    <div class="about" aria-live="polite">
+      <p class="on" data-en="Your everyday setup. The other profiles start as a copy of it.">Twoje ustawienia na co dzień. Pozostałe profile zaczynają jako ich kopia.</p>
+      <p data-en="Long fights in a small arena: armor, totems, golden apples, potions and clicks per second.">Długie walki na małej arenie: zbroja, totemy, złote jabłka, mikstury i kliknięcia na sekundę.</p>
+      <p data-en="Flight first: speed, elytra durability, rockets and coordinates.">Najpierw lot: prędkość, wytrzymałość elytry, rakiety i koordynaty.</p>
+      <p data-en="One opponent and as little on screen as possible. Cooldowns are larger.">Jeden przeciwnik i jak najmniej na ekranie. Cooldowny są większe.</p>
+    </div>
+  </div>
+</section>
+
+<section class="own">
+  <div class="wrap split">
+    <div>
+      <h2 data-en="Its own hotbar, hearts, chat and Tab">Własny hotbar, serca, czat i Tab</h2>
+      <p data-en="Sharp at every GUI scale, in a color you choose. If a server sends its own texture pack, that pack always wins, so menus and icons on servers look the way they should.">Ostre w każdej skali interfejsu i w kolorze, który wybierzesz. Jeśli serwer ma własną paczkę tekstur, jej wygląd zawsze wygrywa, więc menu i ikony serwerów wyglądają tak, jak powinny.</p>
+    </div>
+    <figure class="stack"><img src="img/tab.webp" width="1380" height="720" loading="lazy" alt="Lista graczy i scoreboard w stylu Embera" data-en-alt="The player list and scoreboard in Ember's look"><img src="img/hotbar.webp" width="1000" height="220" loading="lazy" alt="Hotbar, serca, głód i pasek doświadczenia w stylu Embera" data-en-alt="Hotbar, hearts, hunger and XP bar in Ember's look"></figure>
+  </div>
+  <div class="wrap keys">
+    <div><kbd class="big">B</kbd><p data-en="Next profile">Następny profil</p></div>
+    <div><kbd class="big">V</kbd><p data-en="Zoom, scroll to adjust">Zoom, regulowany kółkiem</p></div>
+    <div><kbd class="big">Alt</kbd><p data-en="Look around without turning">Rozglądanie się bez obracania postaci</p></div>
+    <div><kbd class="big long">Shift</kbd><p data-en="Right Shift opens the menu">Prawy Shift otwiera menu</p></div>
+  </div>
+</section>
+
+<section id="launcher" class="launcher">
+  <div class="wrap head">
+    <h2 data-en="A launcher for your other games too">Launcher także do innych twoich gier</h2>
+    <p data-en="Install Ember, a modpack or any Minecraft with Fabric, Forge or NeoForge. Mods, texture packs and shaders are added right in the window.">Zainstalujesz w nim Embera, modpacka albo dowolnego Minecrafta z Fabric, Forge lub NeoForge. Mody, tekstury i shadery dodasz od razu w oknie.</p>
+  </div>
+  <figure class="wrap window"><img src="img/launcher.webp" width="2080" height="1280" loading="lazy" alt="Okno launchera Embera z kilkoma grami" data-en-alt="The Ember launcher window with several games"></figure>
+  <ol class="wrap steps">
+    <li><h3 data-en="Open the launcher">Otwórz launcher</h3><p data-en="It's a single file. It shows new versions, and one click updates.">To jeden plik. Sam pokazuje nowe wersje, a aktualizujesz jednym kliknięciem.</p></li>
+    <li><h3 data-en="Sign in with Microsoft">Zaloguj się przez Microsoft</h3><p data-en="On Microsoft's own page in your browser. Ember never sees your password.">Na stronie Microsoftu, w przeglądarce. Ember nie widzi twojego hasła.</p></li>
+    <li><h3 data-en="Install and play">Zainstaluj i graj</h3><p data-en="Minecraft, Java and the mods download on their own, about 700 MB the first time.">Minecraft, Java i mody pobiorą się same, za pierwszym razem około 700 MB.</p></li>
+  </ol>
+</section>
+
+<section id="pytania" class="faq">
+  <div class="wrap split">
+    <h2 data-en="Questions">Pytania</h2>
+    <div>
+      <details open><summary data-en="Is it allowed on servers?">Czy można z tym grać na serwerach?</summary><p data-en="Ember shows only what you already know or see: your gear, your effects, your hits. It doesn't aim, click or look through walls for you. One element, the opponent's health, is off by default, because some servers forbid it. Check your server's rules before you turn it on.">Ember pokazuje tylko to, co i tak wiesz lub widzisz: twój sprzęt, efekty i trafienia. Nie celuje, nie klika i nie zagląda przez ściany za ciebie. Jeden element, zdrowie przeciwnika, jest domyślnie wyłączony, bo część serwerów go zabrania. Zanim go włączysz, sprawdź regulamin.</p></details>
+      <details><summary data-en="What makes it light?">Dlaczego jest lekki?</summary><p data-en="It comes with Sodium, Lithium, FerriteCore, ImmediatelyFast and EntityCulling, mods that speed up Minecraft and save memory. You can switch off every Ember element on its own.">Razem z nim instalują się Sodium, Lithium, FerriteCore, ImmediatelyFast i EntityCulling, czyli mody, które przyspieszają Minecrafta i oszczędzają pamięć. Każdy element Embera wyłączysz osobno.</p></details>
+      <details><summary data-en="Can I add my own mods?">Czy mogę dodać własne mody?</summary><p data-en="Yes. Ember is a Fabric mod, so other Fabric mods for the same Minecraft version work next to it. Add them with the Mods button in the launcher.">Tak. Ember to mod do Fabric, więc obok działają inne mody Fabric do tej samej wersji Minecrafta. Dodasz je przyciskiem Mods w launcherze.</p></details>
+      <details><summary data-en="Do I need to own Minecraft?">Czy muszę mieć kupionego Minecrafta?</summary><p data-en="Yes, you need a Microsoft account with Minecraft: Java Edition.">Tak, potrzebujesz konta Microsoft z grą Minecraft: Java Edition.</p></details>
+      <details><summary data-en="Why does Windows show a warning?">Czemu Windows pokazuje ostrzeżenie?</summary><p data-en="The launcher is new and has no paid digital signature, so Windows doesn't recognize it. Download it only from this page or from <a href='https://github.com/czarnabulka/ember-releases'>Ember's GitHub</a>.">Launcher jest nowy i nie ma płatnego podpisu cyfrowego, więc Windows go nie rozpoznaje. Pobieraj go tylko z tej strony albo z <a href="https://github.com/czarnabulka/ember-releases">GitHuba Embera</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="end">
+  <div class="wrap">
+    <h2 data-en="Try it in your next fight">Sprawdź go w następnej walce</h2>
+    <a class="get dark" data-download href="https://github.com/czarnabulka/ember-releases/raw/main/ember-launcher-0.8.0.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 5-5m-5 5-5-5M5 20h14"/></svg><span data-en="Download for Windows">Pobierz na Windows</span></a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#start"><img src="img/ember.svg" alt="" width="28" height="28">Ember</a>
+    <p data-en="Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.">To nie jest oficjalny produkt Minecraft. Nie jest zatwierdzony przez Mojang ani Microsoft i nie jest z nimi powiązany.</p>
+    <a href="https://github.com/czarnabulka/ember-releases">GitHub</a>
+  </div>
+</footer>
+<script src="fire.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
