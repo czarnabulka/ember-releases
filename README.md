@@ -4,9 +4,9 @@
 
 **Polski** · [English](README.en.md)
 
-### [⬇ Pobierz Embera na Windows](https://github.com/czarnabulka/ember-releases/raw/main/ember-launcher-0.8.0.exe)
+### [⬇ Pobierz Embera na Windows](https://github.com/czarnabulka/ember-releases/raw/main/ember-launcher-0.8.1.exe)
 
-Ember 0.13.0 · Minecraft 26.3 · launcher 0.8.0
+Ember 0.13.0 · Minecraft 26.3 · launcher 0.8.1
 
 <img src="images/duel.jpg" alt="Walka na arenie: pierścień wokół przeciwnika, combo i HUD Embera">
 
@@ -58,7 +58,7 @@ Ekran startowy
 
 ## Jak zacząć
 
-1. [Pobierz launcher](https://github.com/czarnabulka/ember-releases/raw/main/ember-launcher-0.8.0.exe) i go uruchom.
+1. [Pobierz launcher](https://github.com/czarnabulka/ember-releases/raw/main/ember-launcher-0.8.1.exe) i go uruchom.
 2. Kliknij **Sign in** i zaloguj się kontem Microsoft, na którym masz Minecrafta Java Edition.
 3. Kliknij **Install**, a potem **Play**.
 
