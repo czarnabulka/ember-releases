@@ -6,7 +6,7 @@
 
 ### [⬇ Pobierz Embera na Windows](https://github.com/czarnabulka/ember-releases/raw/main/ember-launcher-0.8.1.exe)
 
-Ember 0.13.0 · Minecraft 26.3 · launcher 0.8.1
+Ember 0.13.0 · Minecraft 26.3 i 1.21.1 · launcher 0.8.1
 
 <img src="images/duel.jpg" alt="Walka na arenie: pierścień wokół przeciwnika, combo i HUD Embera">
 
@@ -69,6 +69,16 @@ Windows może ostrzec przed nieznanym programem, bo launcher nie ma płatnego po
 <img src="images/launcher.jpg" alt="Launcher Embera">
 
 W launcherze zagrasz też w inne paczki: instaluje paczki i mody z Modrinth dla Fabrica, NeoForge i Forge.
+
+<details>
+<summary><b>Chcę grać na 1.21.1</b></summary>
+<br>
+
+Pobierz [paczkę dla 1.21.1](https://github.com/czarnabulka/ember-releases/raw/main/Ember-0.13.0-mc1.21.1.mrpack). W launcherze kliknij **Add**, potem **From a file** i ją wybierz. To osobna gra obok tej na 26.3, z tym samym HUD-em i efektami.
+
+Masz już grę 1.21.1 z Fabric Loaderem i Fabric API? Wystarczy [sam mod](https://github.com/czarnabulka/ember-releases/raw/main/ember-0.13.0+mc1.21.1.jar) w folderze `mods`.
+
+</details>
 
 <details>
 <summary><b>Mam już własny launcher i chcę tylko moda</b></summary>
