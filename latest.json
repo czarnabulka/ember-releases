@@ -1,8 +1,8 @@
 {
-  "version": "0.12.0",
+  "version": "0.12.1",
   "minecraft": "26.3",
   "loader": "0.20.1",
-  "sha256": "47d17e63621ca92efa565f14d0aea829e0980dcf7f7ab99358348062916421d2",
+  "sha256": "cd315efe210e910748f144f9fcf36fa84485df8a8e3b6cd02b11d8b5f273faf1",
   "files": [
     {
       "path": "mods/fabric-api-0.170.0+26.3.jar",
@@ -52,8 +52,8 @@
     {
       "path": "mods/ferritecore-9.0.0-fabric.jar",
       "hashes": {
-        "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc",
-        "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584"
+        "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584",
+        "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc"
       },
       "downloads": [
         "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar"
@@ -67,8 +67,8 @@
     {
       "path": "mods/ImmediatelyFast-Fabric-1.17.2+26.3.jar",
       "hashes": {
-        "sha1": "df87bab7c3c3ce47a512832272bff961ed8c3903",
-        "sha512": "e245c1039c6889a6a3aba8ada497208ba089883dc200641648f27daadcdd8b8597dea99143858ebbc3c3bbc427354803f4f6aa500bc2e98d8d9455d3dc9b4d77"
+        "sha512": "e245c1039c6889a6a3aba8ada497208ba089883dc200641648f27daadcdd8b8597dea99143858ebbc3c3bbc427354803f4f6aa500bc2e98d8d9455d3dc9b4d77",
+        "sha1": "df87bab7c3c3ce47a512832272bff961ed8c3903"
       },
       "downloads": [
         "https://cdn.modrinth.com/data/5ZwdcRci/versions/T5V2fmpY/ImmediatelyFast-Fabric-1.17.2%2B26.3.jar"
