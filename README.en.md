@@ -4,9 +4,9 @@
 
 [Polski](README.md) · **English**
 
-### [⬇ Download Ember for Windows](https://github.com/czarnabulka/ember-releases/raw/main/ember-launcher-0.8.1.exe)
+### [⬇ Download Ember for Windows](https://github.com/czarnabulka/ember-releases/raw/main/ember-launcher-0.9.0.exe)
 
-Ember 0.13.0 · Minecraft 26.3 and 1.21.1 · launcher 0.8.1
+Ember 0.13.0 · Minecraft 26.3 and 1.21.1 · launcher 0.9.0
 
 <img src="images/duel.jpg" alt="A fight in an arena: a ring around the opponent, the combo and Ember's HUD">
 
@@ -58,7 +58,7 @@ Title screen
 
 ## Getting started
 
-1. [Download the launcher](https://github.com/czarnabulka/ember-releases/raw/main/ember-launcher-0.8.1.exe) and run it.
+1. [Download the launcher](https://github.com/czarnabulka/ember-releases/raw/main/ember-launcher-0.9.0.exe) and run it.
 2. Click **Sign in** and use the Microsoft account that owns Minecraft Java Edition.
 3. Click **Install**, then **Play**.
 
@@ -74,7 +74,7 @@ You can play other packs in the launcher too: it installs packs and mods from Mo
 <summary><b>I want to play on 1.21.1</b></summary>
 <br>
 
-Download the [pack for 1.21.1](https://github.com/czarnabulka/ember-releases/raw/main/Ember-0.13.0-mc1.21.1.mrpack). In the launcher, click **Add**, then **From a file**, and pick it. It becomes a separate game next to the 26.3 one, with the same HUD and effects.
+In the launcher, click **Add**, then **New** and **Ember**, choose 1.21.1 and click **Create**. It becomes a separate game next to the 26.3 one, with the same HUD and effects. The launcher shows its updates too.
 
 Already have a 1.21.1 game with Fabric Loader and Fabric API? Then [the mod alone](https://github.com/czarnabulka/ember-releases/raw/main/ember-0.13.0+mc1.21.1.jar) in your `mods` folder is enough.
 

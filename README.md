@@ -4,9 +4,9 @@
 
 **Polski** · [English](README.en.md)
 
-### [⬇ Pobierz Embera na Windows](https://github.com/czarnabulka/ember-releases/raw/main/ember-launcher-0.8.1.exe)
+### [⬇ Pobierz Embera na Windows](https://github.com/czarnabulka/ember-releases/raw/main/ember-launcher-0.9.0.exe)
 
-Ember 0.13.0 · Minecraft 26.3 i 1.21.1 · launcher 0.8.1
+Ember 0.13.0 · Minecraft 26.3 i 1.21.1 · launcher 0.9.0
 
 <img src="images/duel.jpg" alt="Walka na arenie: pierścień wokół przeciwnika, combo i HUD Embera">
 
@@ -58,7 +58,7 @@ Ekran startowy
 
 ## Jak zacząć
 
-1. [Pobierz launcher](https://github.com/czarnabulka/ember-releases/raw/main/ember-launcher-0.8.1.exe) i go uruchom.
+1. [Pobierz launcher](https://github.com/czarnabulka/ember-releases/raw/main/ember-launcher-0.9.0.exe) i go uruchom.
 2. Kliknij **Sign in** i zaloguj się kontem Microsoft, na którym masz Minecrafta Java Edition.
 3. Kliknij **Install**, a potem **Play**.
 
@@ -74,7 +74,7 @@ W launcherze zagrasz też w inne paczki: instaluje paczki i mody z Modrinth dla 
 <summary><b>Chcę grać na 1.21.1</b></summary>
 <br>
 
-Pobierz [paczkę dla 1.21.1](https://github.com/czarnabulka/ember-releases/raw/main/Ember-0.13.0-mc1.21.1.mrpack). W launcherze kliknij **Add**, potem **From a file** i ją wybierz. To osobna gra obok tej na 26.3, z tym samym HUD-em i efektami.
+W launcherze kliknij **Add**, potem **New** i **Ember**, wybierz 1.21.1 i kliknij **Create**. To osobna gra obok tej na 26.3, z tym samym HUD-em i efektami. Launcher pokaże też jej aktualizacje.
 
 Masz już grę 1.21.1 z Fabric Loaderem i Fabric API? Wystarczy [sam mod](https://github.com/czarnabulka/ember-releases/raw/main/ember-0.13.0+mc1.21.1.jar) w folderze `mods`.
 

@@ -94,5 +94,8 @@
         "server": "unsupported"
       }
     }
+  ],
+  "others": [
+    "1.21.1"
   ]
 }
