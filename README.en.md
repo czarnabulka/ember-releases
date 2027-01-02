@@ -4,9 +4,9 @@
 
 [Polski](README.md) · **English**
 
-### [⬇ Download Ember for Windows](https://github.com/czarnabulka/ember-releases/raw/main/ember-launcher-0.9.0.exe)
+### [⬇ Download Ember for Windows](https://github.com/czarnabulka/ember-releases/raw/main/ember-launcher-0.10.0.exe)
 
-Ember 0.13.0 · Minecraft 26.3 and 1.21.1 · launcher 0.9.0
+Ember 0.13.0 · Minecraft 26.3 and 1.21.1 · launcher 0.10.0
 
 <img src="images/duel.jpg" alt="A fight in an arena: a ring around the opponent, the combo and Ember's HUD">
 
@@ -58,7 +58,7 @@ Title screen
 
 ## Getting started
 
-1. [Download the launcher](https://github.com/czarnabulka/ember-releases/raw/main/ember-launcher-0.9.0.exe) and run it.
+1. [Download the launcher](https://github.com/czarnabulka/ember-releases/raw/main/ember-launcher-0.10.0.exe) and run it.
 2. Click **Sign in** and use the Microsoft account that owns Minecraft Java Edition.
 3. Click **Install**, then **Play**.
 
